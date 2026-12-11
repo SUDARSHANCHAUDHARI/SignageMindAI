@@ -46,6 +46,9 @@ export const onRequestPost = async (context: {
     if (message.length > MAX_MESSAGE_CHARS) {
       return json({ error: `message must be ${MAX_MESSAGE_CHARS} characters or fewer` }, 413)
     }
+    if (sessionId !== undefined && typeof sessionId !== 'string') {
+      return json({ error: 'sessionId must be a string' }, 400)
+    }
     if (sessionId && sessionId.length > MAX_SESSION_ID_CHARS) {
       return json({ error: `sessionId must be ${MAX_SESSION_ID_CHARS} characters or fewer` }, 400)
     }
