@@ -69,7 +69,7 @@ Deployed on **Cloudflare Pages** as a static export + Pages Functions:
 - Build command `npx next build`, output directory `out`.
 - Compatibility flag `nodejs_compat` (for the AI SDKs).
 - Bind a KV namespace as `SESSIONS_KV`.
-- Live at `signagemind.sudarshantechlabs.com`.
+- Live at `mind-signage.sudarshantechlabs.com`.
 
 ## Production Checks
 
